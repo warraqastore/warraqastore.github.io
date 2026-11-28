@@ -135,3 +135,14 @@ h2 .ar-sub{display:block;font-family:BalooA,serif;font-weight:600;font-size:.55e
 
 footer{padding:36px 0 44px;text-align:center;color:var(--ink2);font-size:13px}
 footer .ard{font-size:17px;color:var(--terra);font-weight:600}
+
+.colls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.colls a{padding:9px 18px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-size:13.5px;font-weight:700;color:var(--green);background:#fff}
+.colls a:hover{background:var(--green);color:#fff}
+.shelf.alt{background:var(--cream2)}
+.card.soon{border-style:dashed;background:transparent;max-width:420px;margin:0 auto}
+.card.soon .body{padding-top:34px}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:70px}
+.grid:has(.card.soon){display:flex;justify-content:center}
+.shelf .sec-head{margin-bottom:34px}
