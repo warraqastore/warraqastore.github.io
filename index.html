@@ -11,6 +11,7 @@
 <body>
 
 <header>
+<div class="salebar" id="salebar"><span class="sb-a" dir="rtl">خصم الافتتاح ٥٠٪</span><span class="sb-e">Launch discount, 50% off everything</span><span class="sb-t" id="salet" dir="ltr">--</span></div>
   <div class="wrap nav">
     <a class="brand" href="#top">
       <img src="assets/img/icon.png" alt="Warraqa Store">
@@ -18,10 +19,11 @@
     </a>
     <nav class="navlinks">
       <a href="#collections">Collections</a>
-      <a href="#how">How to order</a>
+      <a href="#how">How to buy</a>
       <a href="#sample">Free sample</a>
       <a href="#contact">Contact</a>
       <a class="pill" href="https://wa.me/201280742224?text=Salam%21+I+have+a+question+about+Warraqa+Store+printables.">WhatsApp us</a>
+      <button class="menubtn" id="menubtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
     </nav>
   </div>
 </header>
@@ -31,10 +33,10 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="kick">Printable books and kits · مطبوعات جاهزة للطباعة</span>
+      <span class="kick">Digital books and printable kits · كتب رقمية</span>
       <h1>Printables<br>worth printing.</h1>
       <div class="sub-ar">وراقة ستور، كل اللي تطبعه في مكان واحد</div>
-      <p>Coloring books, channel books and learning kits for children, as print-ready PDFs. Pick a collection, order in a message, and the files land in your inbox. Print at home or at any print shop.</p>
+      <p>Coloring books, our channel ebook and learning kits for children, as print-ready PDFs. Pick a collection, order in a message, and the files land in your inbox. Print at home or at any print shop.</p>
       <div class="cta">
         <a class="btn btn-g" href="#collections">Browse collections</a>
         <a class="btn btn-o" href="#sample">Get the free sample</a>
@@ -58,7 +60,7 @@
       <p>One store, several shelves. Each product arrives as print-ready PDFs. Print as many copies as your own family or classroom needs.</p>
       <div class="colls">
         <a href="#coloring">Coloring books · كتب التلوين</a>
-        <a href="#channel">Channel books · كتب القناة</a>
+        <a href="#channel">The Sealed File · الملف المختوم</a>
         <a href="#huroof">Huroof House · تعليم العربي للأطفال</a>
         <a href="#quran">Quran · القرآن</a>
       </div>
@@ -71,39 +73,55 @@
     <div class="sec-head">
       <span class="kick">Collection · قسم</span>
       <h2>Coloring books<span class="ar-sub">كتب التلوين</span></h2>
-      <p>Clean, bold line art made to be colored. Printed pages stay free of background marks so crayons and markers have a clear sheet.</p>
+      <p>Clean, bold line art made to be colored. Every page carries only the faintest store mark, so crayons and markers still have a clear sheet.</p>
     </div>
     <div class="grid">
-      <div class="card soon">
+      <div class="card">
+        <div class="imgwrap tall"><img src="assets/img/animals_cover.jpg" alt="Cute Animal Friends coloring book cover"></div>
         <div class="body">
-          <span class="cat">Coloring books</span>
-          <h3>Coloring books are on the way</h3>
-          <div class="ar-name">كتب التلوين قريبًا</div>
-          <p class="desc">Our first coloring books are being drawn now. Message us and we will tell you the moment they are ready.</p>
-          <div class="chips"><span>Coming soon</span><span>PDF</span><span>A4 + US Letter</span></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+Tell+me+when+new+coloring+books+arrive+at+Warraqa+Store.">Tell me when it's out</a>
+          <span class="cat">Coloring book · English</span>
+          <h3>Cute Animal Friends</h3>
+          <div class="ar-name">أصدقاء الحيوانات اللطفاء</div>
+          <p class="desc">30 adorable animals to color, for ages 4 to 8. Big, bold outlines, one animal per page. Print as many copies as you like for your own family.</p>
+          <div class="chips"><span>34 pages</span><span>30 animals</span><span>US Letter</span></div>
+          <div class="pricerow" data-uold="6.99" data-unew="3.49" data-old="175" data-new="90"><span class="price"><span class="pnow">90<small class="cur">EGP</small></span><s class="was">175 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$3.49</b><s class="uo">$6.99</s></div></div>
+          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+buy+the+Cute+Animal+Friends+coloring+book+PDF+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Buy%3A%20Cute%20Animal%20Friends">Buy by email (EGP)</a>
+          <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+          <a class="btn mail amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="channel" class="shelf alt">
+<section id="channel" class="sealedsec">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kick">Collection · قسم</span>
-      <h2>Channel books<span class="ar-sub">كتب القناة</span></h2>
-      <p>The printable books made for our channel, ready to download and print.</p>
+      <span class="kick">The Sealed File · الملف المختوم</span>
+      <h2>Real cases. Still unsolved.<span class="ar-sub">قضايا حقيقية لم تُحل</span></h2>
+      <p>The book and the channel behind it. Twelve real unsolved cases, told in the voice of The Sealed File.</p>
     </div>
-    <div class="grid">
-      <div class="card soon">
-        <div class="body">
-          <span class="cat">Channel books</span>
-          <h3>Channel books are on the way</h3>
-          <div class="ar-name">كتب القناة قريبًا</div>
-          <p class="desc">Books that go with our channel videos are being prepared. Message us to hear when they go live.</p>
-          <div class="chips"><span>Coming soon</span><span>PDF</span><span>A4 + US Letter</span></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+Tell+me+when+new+channel+books+arrive+at+Warraqa+Store.">Tell me when it's out</a>
+    <div class="sealedgrid">
+      <div class="sealedbook">
+        <img src="assets/img/sealed_cover.jpg" alt="The Sealed File ebook cover">
+      </div>
+      <div class="sealedinfo">
+        <span class="cat">Arabic ebook · digital only</span>
+        <h3>الملف المختوم</h3>
+        <p class="desc">اثنا عشر لغزًا موثقًا من أرشيف قناة الملف المختوم، في كتاب واحد. يُقرأ على الشاشة، ويصلك PDF على إيميلك.</p>
+        <div class="chips"><span>131 pages</span><span>12 cases</span><span>Arabic PDF</span></div>
+        <div class="pricerow" data-uold="5.99" data-unew="2.99" data-old="150" data-new="75"><span class="price"><span class="pnow">75<small class="cur">EGP</small></span><s class="was">150 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$2.99</b><s class="uo">$5.99</s></div></div>
+        <div class="btnrow">
+          <a class="btn btn-gold" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+buy+the+Sealed+File+ebook+PDF+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn btn-ghost" href="sealed/">Open The Sealed File page</a>
+        </div>
+        <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+        <a class="btn btn-ghost amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
+        <div class="chanlinks">
+          <a href="https://www.youtube.com/@SealedFileAR">YouTube</a>
+          <a href="https://www.tiktok.com/@sealedfilear">TikTok</a>
+          <a href="https://x.com/SealedFileAR">X</a>
         </div>
       </div>
     </div>
@@ -116,6 +134,12 @@
       <span class="kick">Huroof House · بيت الحروف</span>
       <h2>Arabic for little hands<span class="ar-sub">تعليم العربي للأطفال</span></h2>
       <p>Huroof House is our kids' Arabic shelf: bilingual kits for ages 3 to 7, typeset with a real Arabic typeface, every letter in all four of its forms.</p>
+      <div class="brandrow">
+      <span>Huroof House online · بيت الحروف على الإنترنت</span>
+      <a href="https://www.youtube.com/@HuroofHouse">YouTube</a>
+      <a href="#" data-brand="x" hidden>X</a>
+      <a href="#" data-brand="tiktok" hidden>TikTok</a>
+    </div>
     </div>
     <div class="grid">
       <div class="card">
@@ -126,9 +150,11 @@
           <div class="ar-name">حروفي الأولى</div>
           <p class="desc">28 letter cards, 28 tracing pages, wall poster, vowel chart, joining rules and a parent guide, the alphabet, done properly.</p>
           <div class="chips"><span>69 pages</span><span>28 letters</span><span>4 forms each</span></div>
-          <div class="pricerow"><span class="price">$14.99</span><small>launch price</small></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Arabic+Alphabet+Kit+%28%2414.99%29+from+Warraqa+Store.">Order on WhatsApp</a>
-          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Order%3A%20Arabic%20Alphabet%20Kit">Order by email</a>
+          <div class="pricerow" data-uold="14.99" data-unew="7.49" data-old="400" data-new="200"><span class="price"><span class="pnow">200<small class="cur">EGP</small></span><s class="was">400 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$7.49</b><s class="uo">$14.99</s></div></div>
+          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Arabic+Alphabet+Kit+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Buy%3A%20Arabic%20Alphabet%20Kit">Buy by email (EGP)</a>
+          <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+          <a class="btn mail amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
         </div>
       </div>
 
@@ -141,9 +167,11 @@
           <div class="ar-name">أرقامي الأولى</div>
           <p class="desc">Counting dots, tracing and number words. Every Eastern Arabic numeral from ١ to ٢٠, with a certificate at the finish line.</p>
           <div class="chips"><span>25 pages</span><span>Numbers 1–20</span><span>Tracing + counting</span></div>
-          <div class="pricerow"><span class="price">$8.99</span></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Arabic+Numbers+1-20+Kit+%28%248.99%29+from+Warraqa+Store.">Order on WhatsApp</a>
-          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Order%3A%20Arabic%20Numbers%20Kit">Order by email</a>
+          <div class="pricerow" data-uold="8.99" data-unew="4.49" data-old="250" data-new="125"><span class="price"><span class="pnow">125<small class="cur">EGP</small></span><s class="was">250 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$4.49</b><s class="uo">$8.99</s></div></div>
+          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Arabic+Numbers+1-20+Kit+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Buy%3A%20Arabic%20Numbers%20Kit">Buy by email (EGP)</a>
+          <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+          <a class="btn mail amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
         </div>
       </div>
 
@@ -156,9 +184,11 @@
           <div class="ar-name">دفتر الأنشطة</div>
           <p class="desc">Play-dough mats, letter hunts and sound cards. Shape it, colour it, find it. The hands-on companion to the alphabet kit.</p>
           <div class="chips"><span>42 pages</span><span>28 mats</span><span>Hunts + cards</span></div>
-          <div class="pricerow"><span class="price">$7.99</span></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Arabic+Letters+Activity+Pack+%28%247.99%29+from+Warraqa+Store.">Order on WhatsApp</a>
-          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Order%3A%20Activity%20Pack">Order by email</a>
+          <div class="pricerow" data-uold="7.99" data-unew="3.99" data-old="225" data-new="115"><span class="price"><span class="pnow">115<small class="cur">EGP</small></span><s class="was">225 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$3.99</b><s class="uo">$7.99</s></div></div>
+          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Arabic+Letters+Activity+Pack+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Buy%3A%20Activity%20Pack">Buy by email (EGP)</a>
+          <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+          <a class="btn mail amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
         </div>
       </div>
 
@@ -170,10 +200,12 @@
           <h3>The Complete Bundle</h3>
           <div class="ar-name">المجموعة الكاملة</div>
           <p class="desc">All four kits together: alphabet, numbers, activity pack and Quran tracker. Everything a child needs for a full first year of Arabic.</p>
-          <div class="chips"><span>149 pages</span><span>4 kits</span><span>Save $7</span></div>
-          <div class="pricerow"><span class="price">$30.99<small class="was">$37.96</small></span></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Complete+Huroof+House+Bundle+from+Warraqa+Store+%28%2430.99%29.">Order on WhatsApp</a>
-          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Order%3A%20Complete%20Bundle">Order by email</a>
+          <div class="chips"><span>149 pages</span><span>4 kits</span><span class="save" data-sale="Save 105 EGP" data-full="Save 200 EGP">Save 105 EGP</span></div>
+          <div class="pricerow" data-uold="30.99" data-unew="15.49" data-old="850" data-new="425"><span class="price"><span class="pnow">425<small class="cur">EGP</small></span><s class="was">850 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$15.49</b><s class="uo">$30.99</s></div></div>
+          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+the+Complete+Huroof+House+Bundle+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Buy%3A%20Complete%20Bundle">Buy by email (EGP)</a>
+          <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+          <a class="btn mail amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
         </div>
       </div>
 
@@ -186,7 +218,7 @@
           <div class="ar-name">جرّب قبل ما تشتري</div>
           <p class="desc">Real pages from every kit, a letter card, a tracing page, counting, an activity and a tracker page. See the quality yourself.</p>
           <div class="chips"><span>PDF</span><span>A4 + US Letter</span><span>No signup</span></div>
-          <div class="pricerow"><span class="price">$0</span></div>
+          <div class="pricerow"><span class="price">Free</span></div>
           <a class="btn btn-g" href="assets/HuroofHouse-FreeSample.pdf" download>Download the sample</a>
         </div>
       </div>
@@ -211,9 +243,11 @@
           <div class="ar-name">رحلتي مع القرآن</div>
           <p class="desc">Thirty ajzaa, one star at a time. A child's first khatma chart with juz pages, milestones and a completion certificate.</p>
           <div class="chips"><span>13 pages</span><span>30 ajzaa</span><span>Certificates</span></div>
-          <div class="pricerow"><span class="price">$5.99</span></div>
-          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+My+Quran+Tracker+%28%245.99%29+from+Warraqa+Store.">Order on WhatsApp</a>
-          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Order%3A%20Quran%20Tracker">Order by email</a>
+          <div class="pricerow" data-uold="5.99" data-unew="2.99" data-old="175" data-new="90"><span class="price"><span class="pnow">90<small class="cur">EGP</small></span><s class="was">175 EGP</s><em class="off">50% off</em></span><div class="usdline">International: <b class="un">$2.99</b><s class="uo">$5.99</s></div></div>
+          <a class="btn btn-g" href="https://wa.me/201280742224?text=Salam%21+I+would+like+to+order+My+Quran+Tracker+from+Warraqa+Store.">Pay in EGP on WhatsApp</a>
+          <a class="btn mail" href="mailto:yousefmoham44@gmail.com?subject=Buy%3A%20Quran%20Tracker">Buy by email (EGP)</a>
+          <a class="btn btn-o intl" href="#" data-gumroad hidden>Pay in USD by card</a>
+          <a class="btn mail amz" href="#" data-amazon hidden>Buy the printed book on Amazon</a>
         </div>
       </div>
 
@@ -224,19 +258,19 @@
 <section class="how" id="how">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kick">How to order · كيف تطلب</span>
+      <span class="kick">How to buy · كيف تشتري</span>
       <h2>Three steps, no accounts<span class="ar-sub">بدون تسجيل ولا اشتراك</span></h2>
     </div>
     <div class="steps">
       <div class="step">
         <div class="n">1</div>
         <h4>Message us</h4>
-        <p><span class="ar-step">راسلنا واتساب أو إيميل</span><br>Tap "Order on WhatsApp" on any kit, or email us. Tell us which product you want, that's all we need.</p>
+        <p><span class="ar-step">راسلنا واتساب أو إيميل</span><br>Tap "Pay in EGP on WhatsApp" on any product, or email us. Tell us which product you want, that's all we need.</p>
       </div>
       <div class="step">
         <div class="n">2</div>
         <h4>Pay your way</h4>
-        <p><span class="ar-step">ادفع بإنستاباي أو المحفظة</span><br>In Egypt: InstaPay or any mobile wallet, in Egyptian pounds. Outside Egypt: we confirm the easiest option when you order. Prices are in USD; we convert at the day's rate.</p>
+        <p><span class="ar-step">ادفع بإنستاباي أو المحفظة</span><br>In Egypt: InstaPay or any mobile wallet, in Egyptian pounds. Outside Egypt: pay by card in US dollars (card checkout opens soon; until then message us and we will help). Every product shows both prices.</p>
       </div>
       <div class="step">
         <div class="n">3</div>
@@ -267,9 +301,9 @@
 <section id="kdp">
   <div class="wrap">
     <div class="kdpsoon">
-      <div class="ard">قريبًا على أمازون</div>
-      <h2>Coming soon: printed books on Amazon KDP</h2>
-      <p>Our kits, as real printed workbooks delivered to your door, no printing needed. We're preparing our first paperback titles right now. Join the waitlist by messaging us and you'll hear the moment they go live.</p>
+      <div class="ard">النسخ المطبوعة على أمازون: قريبًا</div>
+      <h2>Printed editions on Amazon: coming</h2>
+      <p>Some of our books will also come as real paperbacks. When a printed edition goes live, the link appears right on that book's card. Until then, every book here is a digital PDF.</p>
     </div>
   </div>
 </section>
@@ -310,5 +344,55 @@
   </div>
 </footer>
 
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dhead"><span>Menu · القائمة</span><button id="dclose" aria-label="Close menu">&times;</button></div>
+  <nav>
+    <a href="#top">Home · الرئيسية</a>
+    <a href="#coloring">Coloring books · كتب التلوين</a>
+    <a href="#channel" class="dseal">The Sealed File · الملف المختوم</a>
+    <a href="#huroof">Huroof House · بيت الحروف</a>
+    <a href="#quran">Quran · القرآن</a>
+    <a href="#how">How to buy · كيف تشتري</a>
+    <a href="#sample">Free sample · عينة مجانية</a>
+    <a href="#kdp">Printed on Amazon · قريبًا</a>
+    <a href="#about">About · عنّا</a>
+    <a href="#contact">Contact · تواصل</a>
+  </nav>
+</aside>
+<script>
+(function(){var b=document.getElementById('menubtn'),d=document.getElementById('drawer'),s=document.getElementById('scrim'),c=document.getElementById('dclose');
+function set(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);d.setAttribute('aria-hidden',!o);}
+b.onclick=function(){set(true)};c.onclick=s.onclick=function(){set(false)};
+d.querySelectorAll('a').forEach(function(a){a.onclick=function(){set(false)}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script>
+<script>
+/* SALE CONFIG: one date controls every strike-through, badge and timer. After it passes,
+   prices revert to the old (full) price automatically. To end early or extend, edit SALE_END. */
+var SALE_END=new Date('2026-12-28T23:59:59+02:00');
+(function(){
+function pad(n){return n<10?'0'+n:''+n}
+function fmt(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function revert(){
+  document.body.classList.add('sale-over');
+  var sb=document.getElementById('salebar'); if(sb) sb.style.display='none';
+  document.querySelectorAll('.pricerow[data-old]').forEach(function(r){
+    var p=r.querySelector('.price');
+    p.innerHTML='<span class="pnow">'+fmt(r.dataset.old)+'<small class="cur">EGP</small></span>';
+    var u=r.querySelector('.usdline'); if(u) u.innerHTML='International: <b class="un">$'+r.dataset.uold+'</b>';
+  });
+  document.querySelectorAll('.save').forEach(function(s){s.textContent=s.dataset.full});
+}
+function tick(){
+  var d=SALE_END-new Date();
+  if(d<=0){revert();return false}
+  var days=Math.floor(d/864e5),hh=Math.floor(d%864e5/36e5),mm=Math.floor(d%36e5/6e4),ss=Math.floor(d%6e4/1e3);
+  var t=document.getElementById('salet'); if(t) t.textContent='Ends in '+days+'d '+pad(hh)+'h '+pad(mm)+'m '+pad(ss)+'s';
+  return true;
+}
+if(tick()){var iv=setInterval(function(){if(!tick())clearInterval(iv)},1000)}
+})();
+</script>
 </body>
 </html>
