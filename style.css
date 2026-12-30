@@ -84,7 +84,6 @@ h2 .ar-sub{display:block;font-family:BalooA,serif;font-weight:600;font-size:.55e
 .pricerow{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
 .price{font-family:Fraunces,serif;font-weight:800;font-size:24px;color:var(--green)}
 .price small{font-family:Inter;font-size:12px;font-weight:600;color:var(--ink2)}
-.was{text-decoration:line-through;color:#a49c88;font-size:14px;font-weight:600;margin-left:8px}
 .card .btn{justify-content:center;font-size:14px;padding:11px 20px}
 .card .btn.mail{background:none;border:1.5px solid var(--line);color:var(--ink2);margin-top:8px;font-weight:600}
 .card.free{background:var(--green);border-color:var(--green)}
@@ -149,7 +148,6 @@ section[id]{scroll-margin-top:70px}
 
 /* EGP */
 .price .cur{font-size:.5em;font-weight:700;margin-inline-start:6px;letter-spacing:.08em;color:var(--ink2)}
-.price .was{margin-inline-start:10px}
 /* drawer */
 .menubtn{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:0 10px;cursor:pointer}
 .menubtn span{display:block;height:2px;background:var(--ink);border-radius:2px}
@@ -190,23 +188,16 @@ section[id]{scroll-margin-top:70px}
 .brandrow a:hover{background:var(--green);color:#fff}
 
 /* launch sale */
-.salebar{background:#c0562f;color:#fff;display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;padding:7px 14px;font-size:13px;font-weight:700;text-align:center}
-.salebar .sb-a{font-family:BalooA,serif;font-size:15px}
-.salebar .sb-t{background:rgba(0,0,0,.22);padding:2px 12px;border-radius:99px;font-variant-numeric:tabular-nums;letter-spacing:.03em}
-.price .was{text-decoration:line-through;color:#8a8576;font-weight:600;font-size:.55em;margin-inline-start:10px}
-.price .off{font-style:normal;background:var(--terra);color:#fff;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:3px 9px;border-radius:99px;margin-inline-start:10px;vertical-align:middle}
-.sealedinfo .price .was{color:#8d8068}
-@media(max-width:560px){.salebar .sb-e{display:none}}
 .usdline{width:100%;margin-top:4px;font-size:14px;color:var(--ink2);font-weight:600}
 .usdline .un{color:var(--ink)}.usdline .uo{margin-inline-start:8px;color:#8a8576;font-weight:500}
 .pricerow{flex-wrap:wrap}
 .sealedinfo .usdline{color:#b9ab91}.sealedinfo .usdline .un{color:#f3e6c9}
 
 /* region views */
-.usdline .price{font-size:18px}.usdline .price .was{font-size:.75em}.usdline .off{display:none}
+.usdline .price{font-size:18px}
 .region-eg .p-usd{display:none!important}
 .region-intl .p-eg{display:none!important}
-.region-intl .usdline{margin:0}.region-intl .usdline .price{font-size:24px}.region-intl .usdline .off{display:inline-block}
+.region-intl .usdline{margin:0}.region-intl .usdline .price{font-size:24px}
 .sealedinfo .region-intl .usdline .price{font-size:24px}
 .btn-intl{display:none}
 .region-intl .btn-intl{display:inline-flex}.region-intl .btn-eg{display:none!important}
@@ -244,6 +235,5 @@ body.gate-open{overflow:hidden}
 [dir=rtl] .strip span{letter-spacing:.02em}
 [dir=rtl] .drawer{right:auto;left:0;transform:translateX(-105%);box-shadow:12px 0 40px rgba(0,0,0,.2)}
 [dir=rtl].menu-open .drawer,[dir=rtl] .menu-open .drawer{transform:none}
-[dir=rtl] .salebar{letter-spacing:0}
 [dir=rtl] .price,[dir=rtl] .usdline{direction:ltr;text-align:right}
 [dir=rtl] .gate-btn,[dir=rtl] .sw,[dir=rtl] .gate-back{font-family:BalooA,Inter,sans-serif;letter-spacing:0}
