@@ -237,3 +237,5 @@ body.gate-open{overflow:hidden}
 [dir=rtl].menu-open .drawer,[dir=rtl] .menu-open .drawer{transform:none}
 [dir=rtl] .price,[dir=rtl] .usdline{direction:ltr;text-align:right}
 [dir=rtl] .gate-btn,[dir=rtl] .sw,[dir=rtl] .gate-back{font-family:BalooA,Inter,sans-serif;letter-spacing:0}
+
+/* 2026-12-30: launch discount markup removed; prices are final in index.html. */
